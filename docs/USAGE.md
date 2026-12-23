@@ -60,7 +60,7 @@ permissions:
 
 jobs:
   ci:
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     with:
       app_name: myapp
       app_env: production
@@ -171,7 +171,7 @@ permissions:
 
 jobs:
   ci:
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     with:
       app_name: myapp
       app_env: production
@@ -216,7 +216,7 @@ permissions:
 
 jobs:
   ci:
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     with:
       build_args: |
         CI=true
@@ -651,7 +651,7 @@ on:
 
 jobs:
   ci:
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     concurrency:
       group: ci-production-${{ github.event.ref }}
       cancel-in-progress: true
@@ -674,7 +674,7 @@ on:
 
 jobs:
   ci:
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     concurrency:
       group: ci-pull-request-${{ github.event.pull_request.head.ref }}
       cancel-in-progress: true
@@ -708,7 +708,7 @@ jobs:
   preview:
     # only run when updating an 'Open' PR
     if: github.event.pull_request.state == 'open'
-    uses: jalantechnologies/github-ci/.github/workflows/ci.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/ci.yml@v2.5
     with:
       app_name: myapp
       app_env: preview
@@ -934,7 +934,7 @@ on:
 
 jobs:
   clean:
-    uses: jalantechnologies/github-ci/.github/workflows/clean.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/clean.yml@v2.5
     with:
       app_name: myapp
       app_env: preview
@@ -995,7 +995,7 @@ permissions:
 
 jobs:
   clean:
-    uses: jalantechnologies/github-ci/.github/workflows/clean.yml@v2.5
+    uses: btrdotgroup/github-ci/.github/workflows/clean.yml@v2.5
     with:
       app_name: myapp
       app_env: preview

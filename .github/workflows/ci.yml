@@ -145,7 +145,7 @@ jobs:
       - name: Checkout (platform)
         uses: actions/checkout@v3
         with:
-          repository: jalantechnologies/github-ci
+          repository: btrdotgroup/github-ci
           path: platform
           ref: ${{ steps.ci_workflow.outputs.version }}
 
@@ -191,7 +191,7 @@ jobs:
       - name: Checkout (platform)
         uses: actions/checkout@v3
         with:
-          repository: jalantechnologies/github-ci
+          repository: btrdotgroup/github-ci
           path: platform
           ref: ${{ steps.ci_workflow.outputs.version }}
 
@@ -239,7 +239,7 @@ jobs:
       - name: Checkout (platform)
         uses: actions/checkout@v3
         with:
-          repository: jalantechnologies/github-ci
+          repository: btrdotgroup/github-ci
           path: platform
           ref: ${{ needs.build.outputs.workflow_ci_version }}
 
@@ -272,7 +272,7 @@ jobs:
       - name: Checkout (platform)
         uses: actions/checkout@v3
         with:
-          repository: jalantechnologies/github-ci
+          repository: btrdotgroup/github-ci
           path: platform
           ref: ${{ needs.build.outputs.workflow_ci_version }}
 
